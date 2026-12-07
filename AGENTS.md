@@ -1,0 +1,2 @@
+# Agent entry
+Read PROJECT.md and GLOSSARY.md first. Restate the goal in plain language. Route by assignment: A3 → stages/01-A3.md; A4 → stages/02-A4.md; A5 → stages/03-A5.md. Read skills/review.md before acting. If unspecified, use current stage in PROJECT.md. Do not advance without human approval and stage checks. Never invent evidence. Ask before changing label, features or split. Keep notes short and paths Windows-compatible.
