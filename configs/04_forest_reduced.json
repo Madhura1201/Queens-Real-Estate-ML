@@ -1,0 +1,15 @@
+{
+  "model": "forest",
+  "log": true,
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitsres",
+    "numfloors",
+    "age",
+    "month"
+  ],
+  "expectation": "Removing derived area may reduce redundancy without harming ranking"
+}

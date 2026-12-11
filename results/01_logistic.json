@@ -1,0 +1,13 @@
+{
+  "config": "01_logistic",
+  "expectation": "Property size and location improve ranking",
+  "mean_auc": 0.7681712232655634,
+  "fold_auc": [
+    0.7705101477711694,
+    0.776564459030902,
+    0.7574390629946185
+  ],
+  "params": {
+    "model__C": 0.11721022975334805
+  }
+}

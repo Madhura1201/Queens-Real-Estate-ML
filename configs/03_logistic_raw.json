@@ -1,0 +1,16 @@
+{
+  "model": "logistic",
+  "log": false,
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitsres",
+    "numfloors",
+    "age",
+    "area_per_unit",
+    "month"
+  ],
+  "expectation": "Removing log transform may worsen ranking because of skew"
+}

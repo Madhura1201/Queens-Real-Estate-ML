@@ -1,0 +1,13 @@
+{
+  "config": "03_logistic_raw",
+  "expectation": "Removing log transform may worsen ranking because of skew",
+  "mean_auc": 0.7479182423469877,
+  "fold_auc": [
+    0.7579301816992663,
+    0.7497925731986135,
+    0.7360319721430832
+  ],
+  "params": {
+    "model__C": 0.38566204211634725
+  }
+}

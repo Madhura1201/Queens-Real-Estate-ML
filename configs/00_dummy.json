@@ -1,0 +1,16 @@
+{
+  "model": "dummy",
+  "log": false,
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitsres",
+    "numfloors",
+    "age",
+    "area_per_unit",
+    "month"
+  ],
+  "expectation": "Constant ranking gives AUC 0.5"
+}

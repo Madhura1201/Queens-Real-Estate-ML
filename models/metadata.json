@@ -1,0 +1,21 @@
+{
+  "model_version": "a4-v1",
+  "config": "04_forest_reduced",
+  "training_date_range": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "pluto_version": "24v2",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitsres",
+    "numfloors",
+    "age",
+    "month"
+  ],
+  "threshold": 0.5,
+  "cv_auc": 0.772657634322122
+}

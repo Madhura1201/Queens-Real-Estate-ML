@@ -1,0 +1,16 @@
+{
+  "config": "02_forest",
+  "expectation": "Nonlinear interactions may improve ranking over logistic",
+  "mean_auc": 0.7710045531764274,
+  "fold_auc": [
+    0.7682414617695751,
+    0.7836630651227966,
+    0.7611091326369104
+  ],
+  "params": {
+    "model__n_estimators": 50,
+    "model__min_samples_leaf": 3,
+    "model__max_features": "sqrt",
+    "model__max_depth": 10
+  }
+}

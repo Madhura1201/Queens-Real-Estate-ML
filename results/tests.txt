@@ -1,0 +1,19 @@
+test_boundary (test_pipeline.Checks.test_boundary) ... ok
+test_counts (test_pipeline.Checks.test_counts) ... /mnt/data/Queens-Real-Estate-ML-main/test_pipeline.py:13: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/processed/counts.json' mode='r' encoding='utf-8'>
+  c=json.load(open('data/processed/counts.json'));self.assertEqual(c['development'],[3750,2030]);self.assertEqual(c['holdout'],[4144,2200]);self.assertEqual(c['labeled'],7894)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dates (test_pipeline.Checks.test_dates) ... ok
+test_features (test_pipeline.Checks.test_features) ... ok
+test_reload (test_pipeline.Checks.test_reload) ... /mnt/data/Queens-Real-Estate-ML-main/test_pipeline.py:15: ResourceWarning: unclosed file <_io.TextIOWrapper name='models/metadata.json' mode='r' encoding='utf-8'>
+  m=json.load(open('models/metadata.json')); e=json.load(open('models/example.json')); f=make_features(e['raw'],e['raw']['date']); p=joblib.load('models/final.joblib');self.assertAlmostEqual(p.predict_proba(pd.DataFrame([f])[m['features']])[0,1],e['probability'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/Queens-Real-Estate-ML-main/test_pipeline.py:15: ResourceWarning: unclosed file <_io.TextIOWrapper name='models/example.json' mode='r' encoding='utf-8'>
+  m=json.load(open('models/metadata.json')); e=json.load(open('models/example.json')); f=make_features(e['raw'],e['raw']['date']); p=joblib.load('models/final.joblib');self.assertAlmostEqual(p.predict_proba(pd.DataFrame([f])[m['features']])[0,1],e['probability'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.363s
+
+OK
